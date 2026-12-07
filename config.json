@@ -1,0 +1,25 @@
+{
+    "screen_width": 1200,
+    "screen_height": 800,
+    "grid_width": 150,
+    "grid_height": 100,
+    "colors": [
+        [0, 0, 0],
+        [255, 0, 0],
+        [0, 0, 255]
+    ],
+    "birth_neighbors": [3],
+    "survive_neighbors": [2, 3],
+    "eating_enabled": true,
+    "eating_threshold": 5,
+    "max_steps": 2000,
+    "stop_on_single_color": true,
+    "stop_on_stable": true,
+    "initial_density": 0.35,
+    "num_species": 2,
+    "seed": null,
+    "auto_dezoom": false,
+    "dezoom_rate": 0.003,
+    "min_auto_zoom": 0.2,
+    "base_fps": 25
+}
